@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-16",
+    "numbers": [
+      3,
+      18,
+      26,
+      32,
+      39,
+      43
+    ],
+    "bonus": 5,
+    "payouts": {
+      "2/6": 3,
+      "2/6+B": 5,
+      "3/6": 10,
+      "4/6": 92.6,
+      "5/6": 1181.3,
+      "5/6+B": 94247.1,
+      "6/6": 5000000
+    },
+    "sourceUrl": "https://loteries.lotoquebec.com/en/lotteries/lotto-6-49-resultats",
+    "importedAt": "2026-12-17T12:32:03.573Z",
+    "payoutComplete": true
+  },
+  {
     "date": "2026-12-12",
     "numbers": [
       6,

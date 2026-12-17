@@ -1,9 +1,9 @@
 {
   "state": "success",
   "sourceUrl": "https://loteries.lotoquebec.com/en/lotteries/lotto-6-49-resultats",
-  "lastAttemptAt": "2026-12-13T20:59:48.294Z",
-  "lastSuccessAt": "2026-12-13T20:59:48.294Z",
-  "lastImportedAt": "2026-12-13T20:59:48.294Z",
-  "latestDrawDate": "2026-12-12",
-  "message": "Imported official draw 2026-12-12."
+  "lastAttemptAt": "2026-12-17T12:32:03.573Z",
+  "lastSuccessAt": "2026-12-17T12:32:03.573Z",
+  "lastImportedAt": "2026-12-17T12:32:03.573Z",
+  "latestDrawDate": "2026-12-16",
+  "message": "Imported official draw 2026-12-16."
 }
